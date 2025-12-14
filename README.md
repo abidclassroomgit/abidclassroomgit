@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Abid 👋
 
-<!--
-**abidclassroomgit/abidclassroomgit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Informatics Engineering student with interests in software development, game development, and cybersecurity (future focus).
 
-Here are some ideas to get you started:
+### Tech Stark
+- HTML, CSS, Javascript
+- Next JS, Laravel
+- Bootstrap, Tailwind CSS
+- C++, Python
+- Godot Engine, GDScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Focus
+- Exploring secure coding concepts
+- Web Development
+
+From now, i will use GitHub to document my learning journey and academic projects.
